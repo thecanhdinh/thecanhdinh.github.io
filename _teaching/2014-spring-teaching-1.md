@@ -1,10 +1,10 @@
 ---
-title: "TUTOR AND TEACHING ASSISTANT"
+title: "Teaching assistant"
 collection: teaching
-type: "Machine Learning and Data Mining"
-permalink: /teaching/2014-spring-teaching-1
-venue: "The University of Sydney"
-date: Fed 2019 – Current
+type: "Workshop"
+permalink: /teaching/2015-spring-teaching-1
+venue: "University 1, Department"
+date: 2015-01-01
 location: "Sydney, Australia"
 ---
 
