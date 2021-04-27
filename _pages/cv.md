@@ -17,13 +17,20 @@ Education
 
 Research experience
 ======
+* The School of Computer Science, USYD (Fed 2019 – Current): Phd Candidate
+  * The University of Sydney
+  * Duties included: Design novel algorithms to improve efficiency and effectiveness of Federated Learning System and apply “Multi-model” approaches including Meta-Learning, Multi-task learning, and Personalization to exploit cross-client statistical correlation in Federated Learning.
+  * Supervisor: https://nguyenhoangtran.github.io/
+
+* Integrated circuit Design Lab: Research Assistant
+  * Hanoi University of Science and Technology
+  * Duties included: Research to find out and deploy new algorithms for Motion Estimation block including IME (integer motion estimation) and Intra Prediction in HEVC (High Efficiency Video Coding) on FPGA.
+  * Supervisor: Nguyen Vu Thang
 
 Work experience
 ======
-* Ingenico Vietnam Company Limited: EMBEDDED SOFTWARE ENGINEER
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Ingenico Vietnam Company Limited (Feb 2018 – Aug 2018): Embedded Software Engineer
+  * Develop applications for POS devices include chip cards, contactless, and magstripe transactions for MasterCard, Amex, JCB, Visa
 
 * Fall 2015: Research Assistant
   * Github University
