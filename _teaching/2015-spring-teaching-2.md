@@ -8,5 +8,3 @@ date: 2015-01-01
 location: "Hanoi, VietNam"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
-
