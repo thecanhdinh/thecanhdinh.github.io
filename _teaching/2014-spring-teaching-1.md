@@ -9,18 +9,3 @@ location: "Sydney, Australia"
 ---
 
 This is a description of a teaching experience. You can use markdown like any other post.
-
-Heading 1
-======
-
-Tesst
-
-Heading 2
-======
-
-Test
-
-Heading 3
-======
-
-Test
