@@ -14,9 +14,13 @@ Education
 * B.S. in Electronics and Telecommunication, Hanoi University of Science and Technology, Ha Noi, Viet Nam, 2010-2015
 * M.S. in Data Science at University of Grenoble, Grenoble, France, 2019
 * Ph.D in Computer Science at The University of Sydney Sydney (USYD), Australia, 2019-2021
+
+Research experience
+======
+
 Work experience
 ======
-* Summer 2015: Research Assistant
+* Ingenico Vietnam Company Limited: EMBEDDED SOFTWARE ENGINEER
   * Github University
   * Duties included: Tagging issues
   * Supervisor: Professor Git
