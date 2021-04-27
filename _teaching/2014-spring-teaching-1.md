@@ -1,9 +1,9 @@
 ---
 title: "Teaching assistant"
 collection: teaching
-type: "Workshop"
+type: "Teaching Assistant"
 permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
+venue: "The University of Sydney, Department"
 date: 2015-01-01
 location: "Sydney, Australia"
 ---
