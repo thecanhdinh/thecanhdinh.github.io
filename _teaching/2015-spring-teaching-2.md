@@ -9,6 +9,3 @@ location: "Sydney, Australia"
 ---
 
 From Fed 2019 to Current
-- Being a tutor and teaching assistant of Machine Learning and Data Mining subject (COMP5318) in USYD.
-- Being a tutor of Distributed System subject (COMP3221) in USYD.
-
