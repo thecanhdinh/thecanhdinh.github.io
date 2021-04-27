@@ -1,11 +1,11 @@
 ---
-title: "Teaching experience 1"
+title: "TUTOR AND TEACHING ASSISTANT"
 collection: teaching
-type: "Undergraduate course"
+type: "Machine Learning and Data Mining"
 permalink: /teaching/2014-spring-teaching-1
-venue: "University 1, Department"
-date: 2014-01-01
-location: "City, Country"
+venue: "The University of Sydney"
+date: Fed 2019 – Current
+location: "Sydney, Australia"
 ---
 
 This is a description of a teaching experience. You can use markdown like any other post.
