@@ -1,20 +1,14 @@
 ---
-title: "Teaching experience 2"
+title: "Teaching Assistant and Tutor"
 collection: teaching
-type: "Workshop"
+type: "Teaching assistant and tutor"
 permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+venue: "The University of Sydney, Computer Science"
+date: 2019-01-01
+location: "Sydney, Australia"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
+From Fed 2019 to Current
+- Being a tutor and teaching assistant of Machine Learning and Data Mining subject (COMP5318) in USYD.
+- Being a tutor of Distributed System subject (COMP3221) in USYD.
 
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
