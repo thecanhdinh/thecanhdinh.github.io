@@ -8,4 +8,4 @@ date: 2015-01-01
 location: "Hanoi, VietNam"
 ---
 
-From Fed 2015 to Current: Being a tutor and teaching assistant at Ha Noi University of Science and Technology
+2015: Being a tutor and teaching assistant at Ha Noi University of Science and Technology
