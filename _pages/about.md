@@ -7,6 +7,9 @@ redirect_from:
   - /about/
   - /about.html
 ---
+
+Hi, I am currently pursuing PhD in Computer Science at The University of Sydney Sydney. 
+
 **Education:**
 
   - 2019 - 2022: Phd Candidate in Computer Science at The University of Sydney Sydney, Australia.
