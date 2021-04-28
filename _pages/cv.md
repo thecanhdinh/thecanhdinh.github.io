@@ -32,19 +32,19 @@ Work experience
 * Ingenico Vietnam Company Limited (Feb 2018 – Aug 2018): Embedded Software Engineer
   * Develop applications for POS devices include chip cards, contactless, and magstripe transactions for MasterCard, Amex, JCB, Visa
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Humax R&D Center (Dec 2015 – Oct 2017): Embedded Software Engineer
+  * Develop software applications for automotive products
+
+
+* VTTEK - Viettel Network Technologies Center (Jun 2015 – Dec 2015): Embedded Software Engineer
+  * Building Volib libraries for Packet loss enhancement, Tone Detection (DTMF) and Audio codec libs for (G711, AMR, AMR-WB, GSMFR, GSMHR) to integrate into the Media-Gateway project which uses DSP C6000 multicore processors to process (encode, decode audio) audio in UMTS system
+
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Technical Skills: Machine Learning, Distributed systems, High-Performance Computing, Embedded Systems
+* Programming Languages: Python, C++, Java, Verilog, VHDL
+* Platforms and Tools: PyTorch, TensorFlow, Caffe2, Apache Hadoop, Git, SVN
 
 Publications
 ======
