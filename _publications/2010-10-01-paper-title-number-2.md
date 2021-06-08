@@ -3,8 +3,8 @@ title: "Personalized Federated Learning with Moreau Envelopes"
 collection: publications
 permalink: /publication/2010-10-01-paper-title-number-2
 excerpt: 'Personalized Federated Learning with Moreau Envelopes.'
-date: 2010-10-01
-venue: 'Neurips2020'
+date: 2020-10-01
+venue: 'Neurips'
 paperurl: 'https://proceedings.neurips.cc/paper/2020/file/f4f1f13c8289ac1b1ee0ff176b56fc60-Paper.pdf'
 citation: 'Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen, (2020). &quot;Personalized Federated Learning with Moreau Envelopes.&quot; <i>Neurips 2020</i>. 1(2).'
 ---
