@@ -6,7 +6,7 @@ excerpt: 'Federated Learning with Proximal Stochastic Variance Reduced Gradient 
 date: 2020-10-01
 venue: 'ICPP'
 paperurl: 'https://dl.acm.org/doi/10.1145/3404397.3404457'
-citation: 'Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen, Wei Bao, Albert Y Zomaya, Bing B Zhou, (2020). &quot;Federated Learning with Proximal Stochastic Variance Reduced Gradient Algorithms.&quot; <i>ICPP2020 1</i>. 1(3).'
+citation: 'Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen, Wei Bao, Albert Y Zomaya, Bing B Zhou, (2020). &quot;Federated Learning with Proximal Stochastic Variance Reduced Gradient Algorithms.&quot; <i>ICPP-2020 1</i>.'
 ---
 This paper is about the number 3. The number 4 is left for future work.
 
