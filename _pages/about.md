@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am currently pursuing PhD in Computer Science at The University of Sydney Sydney. 
+Hi, I am currently pursuing PhD in Computer Science at The University of Sydney. 
 
 **Education:**
 
