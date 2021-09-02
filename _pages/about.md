@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am currently pursuing PhD in Computer Science at The University of Sydney. 
+Hi, I received the BE degree in Electronics and Telecommunication from Ha Noi University of Science and Technology, Ha Noi City, Vietnam, in 2015 and Master of Data Science degree from Universite Grenoble Alpes, Grenoble, France, in 2019. I am currently pursuing a Ph.D. degree in Computer Science at The University of Sydney, Sydney, Australia. My supervisor is Dr. Nguyen H. Tran. My research interests include distributed computing, federated learning, machine learning. 
 
 **Education:**
 
