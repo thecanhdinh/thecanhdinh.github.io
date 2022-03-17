@@ -29,6 +29,9 @@ Research experience
 
 Work experience
 ======
+* Canva (Dec 2021 – Current): MACHINE LEARNING ENGINEER
+  * Develop image to text models using Transformer to automatically generate titles for templates designed by Canva.
+
 * Ingenico Vietnam Company Limited (Feb 2018 – Aug 2018): Embedded Software Engineer
   * Develop applications for POS devices include chip cards, contactless, and magstripe transactions for MasterCard, Amex, JCB, Visa
 
