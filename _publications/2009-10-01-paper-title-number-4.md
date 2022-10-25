@@ -3,7 +3,7 @@ title: "DONE: Distributed Approximate Newton-type Method for Federated Edge Lear
 collection: publications
 permalink: /publication/2010-10-01-paper-title-number-4
 excerpt: 'DONE: Distributed Approximate Newton-type Method for Federated Edge Learning'
-date: 2020-11-17
+date: 2022-2-1
 venue: 'IEEE Transactionson Parallel and Distributed Systems'
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/9695269'
 citation: 'Canh T. Dinh, Nguyen H. Tran, Tuan Dung Nguyen, Amir Rezaei Balef, Wei Bao, Bing B. Zhou, and Albert Y. Zomaya, (2022). &quot;DONE: Distributed Approximate Newton-type Method for Federated Edge Learning.&quot; <i>IEEE Transactions on Parallel and Distributed Systems</i>.'
