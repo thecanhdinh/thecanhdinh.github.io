@@ -17,7 +17,7 @@ Education
 
 Research experience
 ======
-* The School of Computer Science, USYD (Fed 2019 – Current): Phd Candidate
+* The School of Computer Science, USYD (Fed 2019 – Sep 2022): Phd Candidate
   * The University of Sydney
   * Duties included: Design novel distributed algorithms to improve privacy, efficiency, and effectiveness of Federated Learning System and apply “Multi-model” approaches including Meta-Learning, Multi-task learning, and Personalization to exploit cross-client statistical correlation in Federated Learning.
   * Supervisor: https://nguyenhoangtran.github.io/
