@@ -3,7 +3,7 @@ title: "A New Look and Convergence Rate of Federated Multi-Task Learning with La
 collection: publications
 permalink: /publication/2010-10-01-paper-title-number-5
 excerpt: 'FedU: A New Look and Convergence Rate of Federated Multi-Task Learning with Laplacian Regularization'
-date: 2020-11-17
+date: 2022-2-1
 venue: 'IEEE Transactions on Neural Networks and Learning Systems'
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/9695269'
 citation: 'Canh T. Dinh, Tung T. Vu, Nguyen H. Tran, Minh N. Dao, Hongyu Zhang, (2022). &quot;A New Look and Convergence Rate of Federated Multi-Task Learning with Laplacian Regularization.&quot; <i> Under review (minor revision) IEEE Transactions on Neural Networks and Learning Systems</i>.'
