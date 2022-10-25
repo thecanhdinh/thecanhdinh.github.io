@@ -1,5 +1,5 @@
 ---
-title: "Teaching assistant"
+title: "Teaching Assistant"
 collection: teaching
 type: "Teaching Assistant"
 permalink: /teaching/2015-spring-teaching-1
