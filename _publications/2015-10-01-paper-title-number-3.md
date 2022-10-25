@@ -6,7 +6,7 @@ excerpt: 'Federated Learning with Proximal Stochastic Variance Reduced Gradient 
 date: 2020-10-01
 venue: 'International Conference on Parallel Processing'
 paperurl: 'https://dl.acm.org/doi/10.1145/3404397.3404457'
-citation: 'Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen, Wei Bao, Albert Y Zomaya, Bing B Zhou, (2020). &quot;Federated Learning with Proximal Stochastic Variance Reduced Gradient Algorithms.&quot; <i>International Conference on Parallel Processing (ICPP)-2020</i>.'
+citation: 'Canh T. Dinh, Nguyen H. Tran, Tuan Dung Nguyen, Wei Bao, Albert Y. Zomaya, Bing B. Zhou, (2020). &quot;Federated Learning with Proximal Stochastic Variance Reduced Gradient Algorithms.&quot; <i>International Conference on Parallel Processing (ICPP)-2020</i>.'
 ---
 Federated Learning (FL) is a fast-developing distributed machine learning technique involving the participation of a massive number of user devices. While FL has benefits of data privacy and the abundance of user-generated data, its challenges of heterogeneity across
 users’ data and devices complicate algorithm design and convergence analysis. To tackle these challenges, we propose an algorithm
