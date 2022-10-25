@@ -12,4 +12,4 @@ Federated learning (FL) is a decentralized and privacy-preserving machine learni
 
 [Download paper here](https://proceedings.neurips.cc/paper/2020/file/f4f1f13c8289ac1b1ee0ff176b56fc60-Paper.pdf)
 
-Recommended citation: Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen. "Personalized Federated Learning with Moreau Envelopes." <i>Neurips 2020</i>. 1(2).
+Recommended citation: Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen. "Personalized Federated Learning with Moreau Envelopes." <i>Neurips</i>. 1(2).

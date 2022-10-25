@@ -14,4 +14,4 @@ that exploits proximal stochastic variance reduced gradient methods for non-conv
 
 [Download paper here](https://dl.acm.org/doi/10.1145/3404397.3404457)
 
-Recommended citation: Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen, Wei Bao, Albert Y Zomaya, Bing B Zhou. (2020). "Federated Learning with Proximal Stochastic Variance Reduced Gradient Algorithms" <i>ICPP 2020</i>. 1(3).
+Recommended citation: Canh T Dinh, Nguyen H Tran, Tuan Dung Nguyen, Wei Bao, Albert Y Zomaya, Bing B Zhou. (2020). "Federated Learning with Proximal Stochastic Variance Reduced Gradient Algorithms" <i>ICPP</i>. 1(3).
