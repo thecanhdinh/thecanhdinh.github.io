@@ -20,12 +20,12 @@ Research experience
 * The School of Computer Science, USYD (Fed 2019 – Sep 2022): Phd Candidate
   * The University of Sydney
   * Duties included: Design novel distributed algorithms to improve privacy, efficiency, and effectiveness of Federated Learning System and apply “Multi-model” approaches including Meta-Learning, Multi-task learning, and Personalization to exploit cross-client statistical correlation in Federated Learning.
-  * Supervisor: https://nguyenhoangtran.github.io/
+  * Supervisor: Dr. Nguyen H. Tran (https://nguyenhoangtran.github.io/)
 
 * Integrated circuit Design Lab: Research Assistant
   * Hanoi University of Science and Technology
   * Duties included: Research to find out and deploy new compression algorithms for Motion Estimation block including IME (integer motion estimation) and Intra Prediction in HEVC (High Efficiency Video Coding) on FPGA.
-  * Supervisor: Nguyen Vu Thang
+  * Supervisor: Dr. Nguyen Vu Thang
 
 Work experience
 ======
