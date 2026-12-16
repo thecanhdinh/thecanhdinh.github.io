@@ -12,7 +12,7 @@ I'm a **Senior Machine Learning Engineer at [Canva](https://www.canva.com)** in 
 
 I hold a **Ph.D. in Computer Science from The University of Sydney**, supervised by [Dr. Nguyen H. Tran](https://nguyenhoangtran.github.io/). My research developed new algorithms for **federated learning**, **distributed optimization** and **privacy-preserving machine learning**, with a focus on training models across many devices that hold different data, without sharing that data. This work was published at top venues, including **NeurIPS**, **IEEE/ACM Transactions on Networking**, **IEEE Transactions on Parallel and Distributed Systems** and **ICPP**.
 
-My path into machine learning started in hardware and embedded systems. Before my Ph.D., I spent several years as an embedded software engineer building audio codecs for telecom networks at Viettel, automotive software at HUMAX in Vietnam and Korea, and payment applications at Ingenico. That background gives me a practical, systems-level view of making models fast, reliable and ready for production.
+My path into machine learning started in hardware and embedded systems. Before my Ph.D., I spent several years as an embedded software engineer building audio codecs for telecom networks at Viettel, automotive software at HUMAX in Vietnam and Korea, and payment applications at Ingenico.
 
 You can find my papers on the [Publications](/publications/) page and on [Google Scholar](https://scholar.google.com.au/citations?user=L3bMES0AAAAJ&hl=en).
 
