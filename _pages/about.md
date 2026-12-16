@@ -37,7 +37,7 @@ redirect_from:
   <div class="card">
     <div class="card__icon"><i class="fas fa-layer-group"></i></div>
     <p class="card__title">10+ years of industry &amp; research experience</p>
-    <p class="card__text">Across machine learning, research and embedded systems, from telecom and automotive to payments and AI.</p>
+    <p class="card__text">Across machine learning, AI agents and embedded systems, from telecom and automotive to payments and AI.</p>
   </div>
   <div class="card">
     <div class="card__icon"><i class="fas fa-chalkboard-teacher"></i></div>
