@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About me: "
+title: "About me"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -8,16 +8,24 @@ redirect_from:
   - /about.html
 ---
 
-I received the BE degree in Electronics and Telecommunication from Ha Noi University of Science and Technology, Ha Noi City, Vietnam, in 2015,  Master of Data Science degree from Universite Grenoble Alpes, Grenoble, France, in 2019, and Ph.D. degree in Computer Science at The University of Sydney, Sydney, Australia in 2023. My supervisor is Dr. Nguyen H. Tran and my research interests include distributed computing, federated learning, and privacy-preserving machine learning. I currently join Canva as Machine Learning Engineer and work on Transformer.
+I'm a **Senior Machine Learning Engineer at [Canva](https://www.canva.com)** in Sydney, where I build machine learning systems that run in production for millions of users. My work at Canva has included Transformer-based image-to-text and multimodal models that automatically generate titles and keywords for Canva's template library.
 
-**Education:**
+I hold a **Ph.D. in Computer Science from The University of Sydney**, supervised by [Dr. Nguyen H. Tran](https://nguyenhoangtran.github.io/). My research developed new algorithms for **federated learning**, **distributed optimization** and **privacy-preserving machine learning**, with a focus on training models across many devices that hold different data, without sharing that data. This work was published at top venues, including **NeurIPS**, **IEEE/ACM Transactions on Networking**, **IEEE Transactions on Parallel and Distributed Systems** and **ICPP**. It includes **pFedMe**, a personalized federated learning algorithm based on Moreau envelopes.
 
-  - 2019-2023: Phd in Computer Science at The University of Sydney Sydney, Australia.
-  - 2019: Master of Data Science at University of Grenoble, Grenoble, France.
-  - 2010-2015: Bachelor of Electronics and Telecommunication at Hanoi University of Science and Technology, Ha Noi, Viet Nam. Studying at Center for Training of excellent Students (CTES – Talent Program).
-  
-**Working Experiments:**
-  - Dec 2021 – Current: Machine Learning Engineer at Canva, Sydney, Austrlia.
-  - Feb 2018 – Aug 2018: Embedded Software Engineer at Ingenico Vietnam Company Limited, Viet Nam.
-  - Dec 2015 – Oct 2017: Embedded Software Engineer at HUMAX R&D Center, Viet Nam and Humax Korea.
-  - Jun 2015 – Dec 2015: Embedded Software Engineer at VTTEK - Viettel Network Technologies Center, Viet Nam.
+My path into machine learning started in hardware and embedded systems. Before my Ph.D., I spent several years as an embedded software engineer building audio codecs for telecom networks at Viettel, automotive software at HUMAX in Vietnam and Korea, and payment applications at Ingenico. That background gives me a practical, systems-level view of making models fast, reliable and ready for production.
+
+You can find my papers on the [Publications](/publications/) page and on [Google Scholar](https://scholar.google.com.au/citations?user=L3bMES0AAAAJ&hl=en).
+
+**Education**
+
+  - 2019–2023: Ph.D. in Computer Science, The University of Sydney, Australia
+  - 2019: Master of Data Science, Université Grenoble Alpes, France
+  - 2010–2015: B.E. in Electronics and Telecommunications, Hanoi University of Science and Technology, Vietnam (Talent Program, CTES)
+
+**Experience**
+
+  - Dec 2021 – present: Senior Machine Learning Engineer, Canva, Sydney, Australia
+  - 2019 – 2022: Teaching Assistant and Tutor, Machine Learning and Data Mining (COMP5318) and Distributed Systems (COMP3221), The University of Sydney
+  - Feb 2018 – Aug 2018: Embedded Software Engineer, Ingenico Vietnam
+  - Dec 2015 – Oct 2017: Embedded Software Engineer, HUMAX R&D Center, Vietnam and Korea
+  - Jun 2015 – Dec 2015: Embedded Software Engineer, Viettel Network Technologies Center (VTTEK), Vietnam

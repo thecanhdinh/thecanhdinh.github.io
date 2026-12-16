@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Canh T. Dinh"
 title_separator          : "-"
 name                     : &name "The Canh Dinh"
-description              : &description "personal description"
+description              : &description "Senior Machine Learning Engineer at Canva. Ph.D. in Computer Science, The University of Sydney."
 url                      : https://thecanhdinh.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "thecanhdinh.github.io"
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Canh T. Dinh"
   avatar           : "profile.png"
-  bio              : "Phd Candidate at The University of Sydney"
-  location         : "Syney, Australia"
-  employer         :
+  bio              : "Senior Machine Learning Engineer at Canva"
+  location         : "Sydney, Australia"
+  employer         : "Canva"
   pubmed           : 
   googlescholar    : "https://scholar.google.com.au/citations?user=L3bMES0AAAAJ&hl=en"
   email            :
