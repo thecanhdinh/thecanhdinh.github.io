@@ -48,7 +48,7 @@ redirect_from:
     <div class="timeline__org">School of Computer Science, The University of Sydney · Sydney, Australia</div>
     <div class="cv-callout">3,000+ citations · 6 publications at NeurIPS and CORE A*/A IEEE venues · Algorithms adopted as standard baselines in federated learning research</div>
     <ul class="timeline__bullets">
-      <li>Invented <strong>pFedMe</strong> (NeurIPS 2020), a foundational personalized federated learning algorithm for learning from non-i.i.d. user data without sharing it. It is now a standard baseline in personalized FL research, cited <strong>800+ times</strong> and adopted across major FL libraries.</li>
+      <li><strong>pFedMe</strong> (NeurIPS 2020): a foundational personalized federated learning algorithm for learning from non-i.i.d. user data without sharing it. It is now a standard baseline in personalized FL research, cited <strong>800+ times</strong> and adopted across major FL libraries.</li>
       <li>Advanced communication-efficient learning on edge devices with <strong>DONE</strong> (IEEE TPDS) and <strong>FEDL</strong> (IEEE/ACM ToN), making privacy-preserving training practical on bandwidth- and energy-constrained phones and IoT devices.</li>
       <li>Unified federated, personalized, multi-task and few-shot learning under one theoretical framework with <strong>FedU</strong> (IEEE TNNLS).</li>
       <li>Open-sourced all implementations, establishing reproducible benchmarks used by the global FL research community.</li>

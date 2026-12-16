@@ -11,7 +11,7 @@ redirect_from:
 <section class="hero">
   <span class="hero__eyebrow">Senior Machine Learning Engineer · Canva</span>
   <h1 class="hero__title">Building <span>safe, trustworthy AI</span> at scale.</h1>
-  <p class="hero__lead">I'm a Senior Machine Learning Engineer at <a href="https://www.canva.com">Canva</a> in Sydney, where I work on <strong>AI safety</strong>: building content moderation models that help keep Canva's generative AI features safe and trustworthy for millions of users.</p>
+  <p class="hero__lead">I'm a Senior Machine Learning Engineer at <a href="https://www.canva.com">Canva</a> in Sydney, where I work on <strong>AI safety</strong>: building content moderation models that help keep Canva's AI agent safe and trustworthy for millions of users.</p>
   <div class="hero__actions">
     <a class="btn-pill btn-pill--primary" href="/publications/"><i class="fas fa-book-open"></i> Publications</a>
     <a class="btn-pill" href="/cv/"><i class="fas fa-file-alt"></i> CV</a>
