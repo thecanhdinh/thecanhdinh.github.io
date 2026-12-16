@@ -18,10 +18,10 @@ redirect_from:
     <div class="timeline__head"><span class="timeline__role">Senior Machine Learning Engineer</span><span class="timeline__date">Dec 2021 – Present</span></div>
     <div class="timeline__org">Canva · Sydney, Australia</div>
     <ul class="timeline__bullets">
-      <li>Lead Canva's content moderation platform, serving <strong>10M+ requests/day</strong>. Eliminated the OpenAI API dependency, reached <strong>98% precision / 97% recall</strong>, unblocked <strong>2.2M wrongly blocked prompts/month</strong>, cut <strong>latency by 50%+</strong> and <strong>infrastructure cost 3×</strong>, and replaced AWS Rekognition to save <strong>$1.6M annually</strong>.</li>
-      <li>Extended it into a <strong>multimodal, policy-aware platform</strong> spanning text, audio and image content, and user groups with tailored policies (Education, Enterprise), using a multi-RAG system with per-use-case databases and model policy adaptation. This safeguards <strong>millions of users</strong> and keeps <strong>every AI feature at Canva</strong> safe to launch.</li>
-      <li>Delivered Magic Alt-Text Suggestions, auto-generating image descriptions for accessibility and SEO (<strong>3.2M dialog opens</strong>), and built Canva's first GPT-V image-captioning prototype, presented to the CEO, Co-Founder and Head of AI.</li>
-      <li>Shipped creator recommendation and keyword suggestion systems end to end: the "Creators You'll Love" recommender (<strong>40K+ daily profile visits, 42% of visitors converting to followers</strong>) and the Relevant Keywords Recommender (<strong>~90% accuracy</strong>), which cuts creators' template design time and improves template search and discoverability.</li>
+      <li>Lead Canva's <strong>content moderation platform</strong> for <strong>AI safety</strong>, built on <strong>LLMs, VLMs and RAG</strong> and serving <strong>10M+ requests/day</strong> at <strong>98% precision / 97% recall</strong>, while cutting <strong>latency by 50%+</strong> and <strong>infrastructure cost 3×</strong>.</li>
+      <li>Extended it into a <strong>multimodal, policy-aware</strong> system across text, image and audio, with tailored policies for <strong>Education</strong> and <strong>Enterprise</strong>, keeping <strong>every AI feature at Canva</strong> safe to launch.</li>
+      <li>Delivered <strong>Magic Alt-Text Suggestions</strong> for <strong>accessibility and SEO</strong>, and built Canva's first <strong>GPT-V image-captioning</strong> prototype.</li>
+      <li>Shipped <strong>recommender systems</strong> end to end, including <strong>"Creators You'll Love"</strong> and the <strong>Relevant Keywords Recommender</strong>.</li>
     </ul>
   </li>
   <li class="timeline__item">
