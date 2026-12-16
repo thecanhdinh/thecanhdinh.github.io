@@ -25,7 +25,7 @@ You can find my papers on the [Publications](/publications/) page and on [Google
 **Experience**
 
   - Dec 2021 – present: Senior Machine Learning Engineer, Canva, Sydney, Australia
-  - 2019 – 2022: Teaching Assistant and Tutor, Machine Learning and Data Mining (COMP5318) and Distributed Systems (COMP3221), The University of Sydney
+  - 2019 – present: Teaching Assistant and Tutor, Machine Learning and Data Mining (COMP5318) and Distributed Systems (COMP3221), The University of Sydney
   - Feb 2018 – Aug 2018: Embedded Software Engineer, Ingenico Vietnam
   - Dec 2015 – Oct 2017: Embedded Software Engineer, HUMAX R&D Center, Vietnam and Korea
   - Jun 2015 – Dec 2015: Embedded Software Engineer, Viettel Network Technologies Center (VTTEK), Vietnam
