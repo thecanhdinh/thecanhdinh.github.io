@@ -192,3 +192,17 @@ a { text-decoration: none; }
 @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } .page__content .hero .hero__title { font-size: 1.75em; } }
 
 #main { animation: none; }
+
+/* Layout: wider container and a roomier sidebar so the profile card never gets cramped */
+@include breakpoint($large) {
+  #main { max-width: 1180px; }
+  .sidebar { width: 25%; margin-right: 3%; padding-left: 1em; padding-right: 1em; }
+  .page { width: 72%; }
+  .sidebar .author__avatar img { width: 130px; height: 130px; max-width: 100%; }
+}
+@include breakpoint($x-large) {
+  .sidebar { width: 23%; }
+  .page { width: 74%; }
+  .sidebar .author__avatar img { width: 150px; height: 150px; }
+}
+.author__urls li { overflow-wrap: anywhere; }
