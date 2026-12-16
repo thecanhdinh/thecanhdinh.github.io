@@ -21,7 +21,7 @@ redirect_from:
       <li>Built Canva's <strong>content moderation platform</strong> for <strong>AI safety</strong> using <strong>LLMs, VLMs and RAG</strong>, serving <strong>10M+ requests/day</strong> at <strong>98% precision / 97% recall</strong>, while cutting <strong>latency by 50%+</strong> and <strong>infrastructure cost 3×</strong>.</li>
       <li>Extended it into a <strong>multimodal, policy-aware</strong> system across text, image and audio, with tailored policies for <strong>Education</strong> and <strong>Enterprise</strong>, keeping <strong>every AI feature at Canva</strong> safe to launch.</li>
       <li>Delivered <strong>Magic Alt-Text Suggestions</strong> for <strong>accessibility and SEO</strong>, and built Canva's first <strong>GPT-V image-captioning</strong> prototype.</li>
-      <li>Shipped <strong>recommender systems</strong> end to end, including <strong>"Creators You'll Love"</strong> and the <strong>Relevant Keywords Recommender</strong>.</li>
+      <li>Shipped <strong>recommender systems</strong> end to end: <strong>"Creators You'll Love"</strong> suggests the right <strong>creators for users to follow</strong>, improving <strong>engagement between users and creators</strong>, and the <strong>Relevant Keywords Recommender</strong> helps creators make their templates easier to <strong>discover</strong>.</li>
     </ul>
   </li>
   <li class="timeline__item">
