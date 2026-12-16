@@ -26,17 +26,17 @@ redirect_from:
 <div class="cards">
   <div class="card">
     <div class="card__icon"><i class="fas fa-shield-alt"></i></div>
-    <p class="card__title">AI safety in production</p>
+    <p class="card__title">AI safety for AI agents</p>
     <p class="card__text">Text and visual moderation platforms built on LLMs, VLMs and retrieval (RAG), protecting every AI feature at Canva.</p>
   </div>
   <div class="card">
     <div class="card__icon"><i class="fas fa-quote-right"></i></div>
-    <p class="card__title">2,000+ citations</p>
+    <p class="card__title">3,000+ citations</p>
     <p class="card__text">6 publications at NeurIPS and CORE A*/A IEEE venues, with algorithms used as standard baselines in federated learning.</p>
   </div>
   <div class="card">
     <div class="card__icon"><i class="fas fa-layer-group"></i></div>
-    <p class="card__title">10+ years experience</p>
+    <p class="card__title">10+ years of industry &amp; research experience</p>
     <p class="card__text">Across machine learning, research and embedded systems, from telecom and automotive to payments and AI.</p>
   </div>
   <div class="card">
