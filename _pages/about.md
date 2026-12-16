@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a **Senior Machine Learning Engineer at [Canva](https://www.canva.com)** in Sydney, where I build machine learning systems that run in production for millions of users. My work at Canva has included Transformer-based image-to-text and multimodal models that automatically generate titles and keywords for Canva's template library.
+I'm a **Senior Machine Learning Engineer at [Canva](https://www.canva.com)** in Sydney, where I work on **AI safety**: building content moderation models that help keep Canva's generative AI features safe and trustworthy for millions of users. Before that, I built Transformer-based image-to-text and multimodal models at Canva that automatically generate titles and keywords for the template library.
 
 I hold a **Ph.D. in Computer Science from The University of Sydney**, supervised by [Dr. Nguyen H. Tran](https://nguyenhoangtran.github.io/). My research developed new algorithms for **federated learning**, **distributed optimization** and **privacy-preserving machine learning**, with a focus on training models across many devices that hold different data, without sharing that data. This work was published at top venues, including **NeurIPS**, **IEEE/ACM Transactions on Networking**, **IEEE Transactions on Parallel and Distributed Systems** and **ICPP**. It includes **pFedMe**, a personalized federated learning algorithm based on Moreau envelopes.
 
