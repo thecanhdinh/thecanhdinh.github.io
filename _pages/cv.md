@@ -18,7 +18,7 @@ redirect_from:
     <div class="timeline__head"><span class="timeline__role">Senior Machine Learning Engineer</span><span class="timeline__date">Dec 2021 – Present</span></div>
     <div class="timeline__org">Canva · Sydney, Australia</div>
     <ul class="timeline__bullets">
-      <li>Lead Canva's <strong>content moderation platform</strong> for <strong>AI safety</strong>, built on <strong>LLMs, VLMs and RAG</strong> and serving <strong>10M+ requests/day</strong> at <strong>98% precision / 97% recall</strong>, while cutting <strong>latency by 50%+</strong> and <strong>infrastructure cost 3×</strong>.</li>
+      <li>Built Canva's <strong>content moderation platform</strong> for <strong>AI safety</strong> using <strong>LLMs, VLMs and RAG</strong>, serving <strong>10M+ requests/day</strong> at <strong>98% precision / 97% recall</strong>, while cutting <strong>latency by 50%+</strong> and <strong>infrastructure cost 3×</strong>.</li>
       <li>Extended it into a <strong>multimodal, policy-aware</strong> system across text, image and audio, with tailored policies for <strong>Education</strong> and <strong>Enterprise</strong>, keeping <strong>every AI feature at Canva</strong> safe to launch.</li>
       <li>Delivered <strong>Magic Alt-Text Suggestions</strong> for <strong>accessibility and SEO</strong>, and built Canva's first <strong>GPT-V image-captioning</strong> prototype.</li>
       <li>Shipped <strong>recommender systems</strong> end to end, including <strong>"Creators You'll Love"</strong> and the <strong>Relevant Keywords Recommender</strong>.</li>
